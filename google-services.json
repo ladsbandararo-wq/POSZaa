@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1056704041988",
+    "project_id": "gen-lang-client-0345258011",
+    "storage_bucket": "gen-lang-client-0345258011.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056704041988:android:2178d6af30387e67cc1151",
+        "android_client_info": {
+          "package_name": "com.aistudio.posfinance.vkmqp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1056704041988-np30tu05jcevv6d6e7vv4r4kgqkabvs7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.aistudio.posfinance.vkmqp",
+            "certificate_hash": "ffedf3aa3851f56fda931989d5ab6eefb516ade5"
+          }
+        },
+        {
+          "client_id": "1056704041988-9qho24abghbn7b41o5ac60jasgqu3qaa.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDKvR_CrpR89mshIlWTAD2tblZiCeM5UnM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1056704041988-9qho24abghbn7b41o5ac60jasgqu3qaa.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
